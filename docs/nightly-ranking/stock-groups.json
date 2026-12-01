@@ -14493,6 +14493,15 @@
     "Source": "TWSE/TPEX official company basics; theme_needs_review"
   },
   {
+    "Symbol": "6475",
+    "Name": "智賦科",
+    "Industry": "待分類",
+    "Themes": [],
+    "CoreThemes": [],
+    "Enabled": true,
+    "Source": "needs_review"
+  },
+  {
     "Symbol": "6477",
     "Name": "安集",
     "Industry": "光電業",
@@ -20215,6 +20224,24 @@
   {
     "Symbol": "7973",
     "Name": "數位至匯",
+    "Industry": "待分類",
+    "Themes": [],
+    "CoreThemes": [],
+    "Enabled": true,
+    "Source": "needs_review"
+  },
+  {
+    "Symbol": "7974",
+    "Name": "數聯資安",
+    "Industry": "待分類",
+    "Themes": [],
+    "CoreThemes": [],
+    "Enabled": true,
+    "Source": "needs_review"
+  },
+  {
+    "Symbol": "7975",
+    "Name": "佳宸",
     "Industry": "待分類",
     "Themes": [],
     "CoreThemes": [],
