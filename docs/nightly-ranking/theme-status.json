@@ -1,383 +1,153 @@
 [
   {
-    "Theme": "資安／雲端",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 5,
-    "AdvancingCount": 5,
-    "DecliningCount": 0,
-    "AdvanceRatioPercent": 100.0,
-    "AverageChange1D": 6.258917054083028240717079606,
-    "AverageChange5D": 29.741349209167883127030353282,
-    "AverageVolumeRatio20D": 2.019716412264669923720800672,
-    "MarketStatus": "升溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "6690",
-      "3029",
-      "2471"
-    ],
-    "WeakSymbols": [
-      "6689",
-      "6214",
-      "2471"
-    ]
-  },
-  {
     "Theme": "營建／資產",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 5,
-    "AdvancingCount": 3,
-    "DecliningCount": 2,
-    "AdvanceRatioPercent": 60.0,
-    "AverageChange1D": 0.2757456510606547522796004300,
-    "AverageChange5D": 1.710383574752687452204025532,
-    "AverageVolumeRatio20D": 0.9996981373802502511650916890,
-    "MarketStatus": "延續",
+    "AdvancingCount": 0,
+    "DecliningCount": 5,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -1.1585028470677387804986490080,
+    "AverageChange5D": -0.0353491992461997726546350660,
+    "AverageVolumeRatio20D": 0.6345088913550315343094648692,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
       "2548",
-      "5534",
-      "2501"
+      "2501",
+      "5534"
     ],
     "WeakSymbols": [
-      "2545",
       "2542",
-      "2501"
+      "2545",
+      "5534"
     ]
   },
   {
     "Theme": "鋼鐵",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 5,
-    "AdvancingCount": 3,
-    "DecliningCount": 2,
-    "AdvanceRatioPercent": 60.0,
-    "AverageChange1D": 0.0575091712073295576575621060,
-    "AverageChange5D": 4.895435841544631415625243152,
-    "AverageVolumeRatio20D": 0.5275025748548648203257084084,
-    "MarketStatus": "延續",
+    "AdvancingCount": 0,
+    "DecliningCount": 5,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -1.2378278750964299765548991240,
+    "AverageChange5D": -0.4211555000211959980127595720,
+    "AverageVolumeRatio20D": 0.4454877485038176185842141213,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
       "2027",
-      "2030",
-      "2006"
+      "2006",
+      "2002"
     ],
     "WeakSymbols": [
-      "2002",
       "2014",
-      "2006"
-    ]
-  },
-  {
-    "Theme": "機器人／自動化",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 10,
-    "AdvancingCount": 4,
-    "DecliningCount": 6,
-    "AdvanceRatioPercent": 40.0,
-    "AverageChange1D": -0.3030691061635670651514155110,
-    "AverageChange5D": 17.775565289896180674560226424,
-    "AverageVolumeRatio20D": 2.4337816177842617128032007204,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "4576",
-      "4583",
-      "2049"
-    ],
-    "WeakSymbols": [
-      "2395",
-      "2308",
-      "4562"
-    ]
-  },
-  {
-    "Theme": "IC設計",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 6,
-    "AdvancingCount": 3,
-    "DecliningCount": 3,
-    "AdvanceRatioPercent": 50.0,
-    "AverageChange1D": -0.4913004740857710930080874083,
-    "AverageChange5D": 9.962784348897910224239329127,
-    "AverageVolumeRatio20D": 1.3224592145296634364326693873,
-    "MarketStatus": "整理",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "3035",
-      "3443",
-      "3661"
-    ],
-    "WeakSymbols": [
-      "2454",
-      "2379",
-      "3034"
-    ]
-  },
-  {
-    "Theme": "高速材料／CCL",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 3,
-    "AdvancingCount": 1,
-    "DecliningCount": 2,
-    "AdvanceRatioPercent": 33.333333333333333333333333333,
-    "AverageChange1D": -1.1045645773923733899620351600,
-    "AverageChange5D": 24.650248618695220636968209783,
-    "AverageVolumeRatio20D": 1.7807647604354565366278318332,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "6213",
-      "2383",
-      "6274"
-    ],
-    "WeakSymbols": [
-      "6274",
-      "2383",
-      "6213"
-    ]
-  },
-  {
-    "Theme": "連接器／高速介面",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 6,
-    "AdvancingCount": 1,
-    "DecliningCount": 5,
-    "AdvanceRatioPercent": 16.666666666666666666666666667,
-    "AverageChange1D": -1.2867545300544764971337980667,
-    "AverageChange5D": 17.911677522465881128251402018,
-    "AverageVolumeRatio20D": 2.6607566812432181775441718897,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "6272",
-      "3023",
-      "3605"
-    ],
-    "WeakSymbols": [
-      "3533",
-      "3689",
-      "3217"
-    ]
-  },
-  {
-    "Theme": "重電／電網",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 12,
-    "AdvancingCount": 0,
-    "DecliningCount": 12,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -1.671442958093754835805025245,
-    "AverageChange5D": 2.6882786100565497668233205242,
-    "AverageVolumeRatio20D": 0.4902663257708586149255102621,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "1615",
-      "1603",
-      "1618"
-    ],
-    "WeakSymbols": [
-      "1609",
-      "1503",
-      "1514"
-    ]
-  },
-  {
-    "Theme": "國防／無人機",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 8,
-    "AdvancingCount": 0,
-    "DecliningCount": 8,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -1.9204266038400754156401632738,
-    "AverageChange5D": 2.282980781981322134692681215,
-    "AverageVolumeRatio20D": 0.5059930511093086149950581461,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "6753",
-      "2634",
-      "2208"
-    ],
-    "WeakSymbols": [
-      "8033",
-      "5284",
-      "2645"
-    ]
-  },
-  {
-    "Theme": "面板／顯示",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 5,
-    "AdvancingCount": 0,
-    "DecliningCount": 5,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.271442203823285991817531762,
-    "AverageChange5D": 4.417734025987192808058915938,
-    "AverageVolumeRatio20D": 0.4706419302566169957392036388,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "8069",
-      "8105",
-      "6116"
-    ],
-    "WeakSymbols": [
-      "3481",
-      "2409",
-      "6116"
+      "2030",
+      "2002"
     ]
   },
   {
     "Theme": "低軌衛星",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 6,
-    "AdvancingCount": 1,
-    "DecliningCount": 5,
-    "AdvanceRatioPercent": 16.666666666666666666666666667,
-    "AverageChange1D": -2.3942540905884867620604843633,
-    "AverageChange5D": 5.394007300284939824542470090,
-    "AverageVolumeRatio20D": 1.0153250638790480811067666573,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "2314",
-      "2419",
-      "2485"
-    ],
-    "WeakSymbols": [
-      "3491",
-      "6285",
-      "3138"
-    ]
-  },
-  {
-    "Theme": "綠能／儲能",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 5,
-    "AdvancingCount": 1,
+    "AdvancingCount": 2,
     "DecliningCount": 4,
-    "AdvanceRatioPercent": 20.0,
-    "AverageChange1D": -2.549567361744895891816324454,
-    "AverageChange5D": 3.184574986358086569899574730,
-    "AverageVolumeRatio20D": 0.9722696991711645777640444278,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "8926",
-      "3708",
-      "2308"
-    ],
-    "WeakSymbols": [
-      "6869",
-      "9958",
-      "2308"
-    ]
-  },
-  {
-    "Theme": "先進封裝",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 3,
-    "AdvancingCount": 0,
-    "DecliningCount": 3,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.5780577920917971909381318467,
-    "AverageChange5D": 8.518256534103990021196163063,
-    "AverageVolumeRatio20D": 0.9396901767047821232355666065,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "3711",
-      "2330",
-      "2449"
-    ],
-    "WeakSymbols": [
-      "2449",
-      "2330",
-      "3711"
-    ]
-  },
-  {
-    "Theme": "筆記型電腦／PC",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 9,
-    "AdvancingCount": 0,
-    "DecliningCount": 9,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.6251317240851323024880254289,
-    "AverageChange5D": -0.4534572310360379519763277411,
-    "AverageVolumeRatio20D": 0.9397841478151217816275676088,
+    "AdvanceRatioPercent": 33.333333333333333333333333333,
+    "AverageChange1D": -1.8859635269225825344363607733,
+    "AverageChange5D": -1.8690032603708514158961170567,
+    "AverageVolumeRatio20D": 0.9124280801358713821845475008,
     "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "2364",
-      "3005",
-      "3231"
+      "2314",
+      "2485",
+      "2419"
     ],
     "WeakSymbols": [
-      "3213",
-      "2382",
-      "2356"
+      "3491",
+      "3138",
+      "6285"
     ]
   },
   {
-    "Theme": "汽車／電動車",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "Theme": "資安／雲端",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 5,
+    "AdvancingCount": 2,
+    "DecliningCount": 3,
+    "AdvanceRatioPercent": 40.0,
+    "AverageChange1D": -1.911324606614731941075800040,
+    "AverageChange5D": 20.593659075089614307588132772,
+    "AverageVolumeRatio20D": 3.0172934703842719423548125448,
+    "MarketStatus": "降溫",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "6690",
+      "3029",
+      "6214"
+    ],
+    "WeakSymbols": [
+      "6689",
+      "2471",
+      "6214"
+    ]
+  },
+  {
+    "Theme": "IC設計",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 6,
     "AdvancingCount": 0,
     "DecliningCount": 6,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.6282743398446856624171301583,
-    "AverageChange5D": 4.0269694617556416312454910017,
-    "AverageVolumeRatio20D": 0.6568313948356717455747377717,
+    "AverageChange1D": -2.9434132331135380277864970167,
+    "AverageChange5D": 0.7484106071791112400098343283,
+    "AverageVolumeRatio20D": 0.8021167412248582288823102261,
     "MarketStatus": "降溫",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "2201",
-      "2204",
-      "2207"
+      "2379",
+      "3034",
+      "3661"
     ],
     "WeakSymbols": [
-      "3665",
-      "2360",
-      "1536"
+      "3035",
+      "3443",
+      "2454"
     ]
   },
   {
-    "Theme": "記憶體",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 11,
-    "AdvancingCount": 0,
-    "DecliningCount": 11,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.6436037701090581702857957727,
-    "AverageChange5D": 7.8181080544516164098370701864,
-    "AverageVolumeRatio20D": 0.6667713572734317982848567562,
+    "Theme": "連接器／高速介面",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 6,
+    "AdvancingCount": 2,
+    "DecliningCount": 4,
+    "AdvanceRatioPercent": 33.333333333333333333333333333,
+    "AverageChange1D": -3.3177208016284372464903768717,
+    "AverageChange5D": 8.092722245456329029061761582,
+    "AverageVolumeRatio20D": 1.6393579693803520043944313495,
     "MarketStatus": "降溫",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "2344",
-      "4967",
-      "8112"
+      "3689",
+      "3023",
+      "3217"
     ],
     "WeakSymbols": [
-      "8299",
-      "2337",
-      "8271"
+      "6272",
+      "3605",
+      "3533"
     ]
   },
   {
     "Theme": "網通設備",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 7,
     "AdvancingCount": 1,
     "DecliningCount": 6,
     "AdvanceRatioPercent": 14.285714285714285714285714286,
-    "AverageChange1D": -2.7802103151626739941266112971,
-    "AverageChange5D": 5.6550136212617024137235994229,
-    "AverageVolumeRatio20D": 1.4532823018379122005486813229,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -3.4686511826336582273842653029,
+    "AverageChange5D": -3.2200665711560261136759137329,
+    "AverageVolumeRatio20D": 1.4945102132703872429560887336,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
       "3704",
@@ -386,228 +156,366 @@
     ],
     "WeakSymbols": [
       "2345",
-      "6285",
+      "3062",
       "2332"
     ]
   },
   {
-    "Theme": "AI電源／機櫃",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 6,
+    "Theme": "重電／電網",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 12,
     "AdvancingCount": 0,
-    "DecliningCount": 6,
+    "DecliningCount": 12,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.9835947674284171628406124267,
-    "AverageChange5D": 11.402723786405564097595169108,
-    "AverageVolumeRatio20D": 1.1350975484620426801910773163,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "6121",
-      "6282",
-      "5309"
-    ],
-    "WeakSymbols": [
-      "2301",
-      "3211",
-      "2308"
-    ]
-  },
-  {
-    "Theme": "晶圓代工",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 4,
-    "AdvancingCount": 0,
-    "DecliningCount": 4,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -2.9944901501869825319983455375,
-    "AverageChange5D": 3.659929781143737401748523960,
-    "AverageVolumeRatio20D": 0.6655565833257214460131154956,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "2330",
-      "5347",
-      "2303"
-    ],
-    "WeakSymbols": [
-      "6770",
-      "2303",
-      "5347"
-    ]
-  },
-  {
-    "Theme": "AI伺服器",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 11,
-    "AdvancingCount": 0,
-    "DecliningCount": 11,
-    "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -3.2840954791709320758034265591,
-    "AverageChange5D": -0.1952077868362023552537628755,
-    "AverageVolumeRatio20D": 0.5931309091883925467963769594,
+    "AverageChange1D": -3.7781613308168946375963367225,
+    "AverageChange5D": -4.827056789018123291665058740,
+    "AverageVolumeRatio20D": 0.5621998568775284852165658246,
     "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "3515",
-      "3231",
-      "2317"
+      "1603",
+      "1618",
+      "1612"
     ],
     "WeakSymbols": [
-      "7711",
-      "6669",
-      "2377"
+      "1519",
+      "1514",
+      "1608"
     ]
   },
   {
-    "Theme": "功率半導體",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 6,
+    "Theme": "筆記型電腦／PC",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 9,
     "AdvancingCount": 0,
-    "DecliningCount": 6,
+    "DecliningCount": 9,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -3.4176522290463635960893718333,
-    "AverageChange5D": 8.451215391143802731893854888,
-    "AverageVolumeRatio20D": 0.6063417859637729451969213342,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -3.9509510641771098153783638322,
+    "AverageChange5D": -5.2525455032766265584291198611,
+    "AverageVolumeRatio20D": 0.7345598655771561546692377618,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "8261",
-      "8255",
-      "6435"
+      "3213",
+      "2353",
+      "3005"
     ],
     "WeakSymbols": [
-      "2481",
-      "5425",
-      "3675"
+      "2324",
+      "2357",
+      "2356"
     ]
   },
   {
     "Theme": "塑化",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 4,
     "AdvancingCount": 0,
     "DecliningCount": 4,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -3.454631551406836869981808265,
-    "AverageChange5D": 3.509616430505647082185542100,
-    "AverageVolumeRatio20D": 0.5234690261106805355525664215,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -4.3764406682189209823095550975,
+    "AverageChange5D": -6.087542811405727948322897025,
+    "AverageVolumeRatio20D": 0.7683534224381498384085484365,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "1326",
+      "6505",
       "1301",
-      "1303"
+      "1326"
     ],
     "WeakSymbols": [
-      "6505",
       "1303",
+      "1326",
       "1301"
     ]
   },
   {
-    "Theme": "封測",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "Theme": "記憶體",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 11,
+    "AdvancingCount": 0,
+    "DecliningCount": 11,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -4.4178758989168971823979837673,
+    "AverageChange5D": -2.8198522929919518682447116527,
+    "AverageVolumeRatio20D": 0.6237227279008197176479144457,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "8299",
+      "2344",
+      "8112"
+    ],
+    "WeakSymbols": [
+      "2408",
+      "2337",
+      "5289"
+    ]
+  },
+  {
+    "Theme": "汽車／電動車",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 6,
     "AdvancingCount": 0,
     "DecliningCount": 6,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -3.7122807247464151619782600467,
-    "AverageChange5D": 10.432012752319177555288499312,
-    "AverageVolumeRatio20D": 0.8823579495173595559115542905,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -4.5143192564616800704074041833,
+    "AverageChange5D": -6.012852229788450421520093975,
+    "AverageVolumeRatio20D": 0.5995224356566255224548012076,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "3711",
-      "8150",
-      "6239"
+      "2204",
+      "2207",
+      "2201"
     ],
     "WeakSymbols": [
-      "3264",
-      "6257",
-      "2449"
+      "3665",
+      "2360",
+      "1536"
     ]
   },
   {
-    "Theme": "被動元件製造",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 8,
-    "AdvancingCount": 1,
-    "DecliningCount": 7,
-    "AdvanceRatioPercent": 12.5,
-    "AverageChange1D": -3.859841340717907101170279440,
-    "AverageChange5D": 17.758041096849117740768151375,
-    "AverageVolumeRatio20D": 1.236919562124845419808937288,
-    "MarketStatus": "降溫",
-    "Source": "user_api_market_data",
-    "LeadingSymbols": [
-      "3026",
-      "2492",
-      "2327"
-    ],
-    "WeakSymbols": [
-      "6173",
-      "2472",
-      "6449"
-    ]
-  },
-  {
-    "Theme": "半導體設備",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 7,
+    "Theme": "綠能／儲能",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 5,
     "AdvancingCount": 0,
-    "DecliningCount": 7,
+    "DecliningCount": 5,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -4.0226917561568050768495602714,
-    "AverageChange5D": 13.819089557042839310503752764,
-    "AverageVolumeRatio20D": 0.7772799514098884981617587782,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -4.795681880995026834100959204,
+    "AverageChange5D": -3.489875116846288811267047280,
+    "AverageVolumeRatio20D": 0.6770251215347963582108752916,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "6640",
-      "5443",
-      "3583"
+      "8926",
+      "3708",
+      "9958"
     ],
     "WeakSymbols": [
-      "3131",
-      "7769",
-      "6187"
+      "2308",
+      "6869",
+      "9958"
     ]
   },
   {
-    "Theme": "PCB",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 31,
-    "AdvancingCount": 2,
-    "DecliningCount": 29,
-    "AdvanceRatioPercent": 6.4516129032258064516129032258,
-    "AverageChange1D": -4.2555327783106625285503844461,
-    "AverageChange5D": 13.433844591161461384818126097,
-    "AverageVolumeRatio20D": 0.9645741028149244392053909906,
-    "MarketStatus": "降溫",
+    "Theme": "面板／顯示",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 5,
+    "AdvancingCount": 0,
+    "DecliningCount": 5,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -5.353460466261877680089765122,
+    "AverageChange5D": -5.722713361523721844186551758,
+    "AverageVolumeRatio20D": 0.5473753124934579803492408925,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "6213",
-      "6672",
-      "2383"
+      "8105",
+      "6116",
+      "2409"
     ],
     "WeakSymbols": [
-      "2368",
-      "2313",
-      "2367"
+      "3481",
+      "8069",
+      "2409"
     ]
   },
   {
-    "Theme": "半導體材料／耗材",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "Theme": "AI伺服器",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 11,
+    "AdvancingCount": 0,
+    "DecliningCount": 11,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -5.5705603243972553124995601755,
+    "AverageChange5D": -8.142719533288666164407870379,
+    "AverageVolumeRatio20D": 0.8116644835246073983861540882,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2377",
+      "2382",
+      "2317"
+    ],
+    "WeakSymbols": [
+      "7711",
+      "3515",
+      "2376"
+    ]
+  },
+  {
+    "Theme": "晶圓代工",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 4,
     "AdvancingCount": 0,
     "DecliningCount": 4,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -4.831826472272361303674250020,
-    "AverageChange5D": 13.401469095448926695773107258,
-    "AverageVolumeRatio20D": 0.6515530386540800191840845904,
+    "AverageChange1D": -5.631013847552738726106501705,
+    "AverageChange5D": -7.1271900681071534312931293375,
+    "AverageVolumeRatio20D": 0.6730993308323879869363607556,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2303",
+      "2330",
+      "5347"
+    ],
+    "WeakSymbols": [
+      "6770",
+      "5347",
+      "2330"
+    ]
+  },
+  {
+    "Theme": "國防／無人機",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 8,
+    "AdvancingCount": 0,
+    "DecliningCount": 8,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -5.6769549792580213858656627162,
+    "AverageChange5D": -5.5014895762663421729277441325,
+    "AverageVolumeRatio20D": 0.6299859519622027890672099429,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2645",
+      "2208",
+      "2634"
+    ],
+    "WeakSymbols": [
+      "5284",
+      "5222",
+      "7402"
+    ]
+  },
+  {
+    "Theme": "機器人／自動化",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 10,
+    "AdvancingCount": 0,
+    "DecliningCount": 10,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -6.042234728059452061381429752,
+    "AverageChange5D": 2.316626081749538234363406576,
+    "AverageVolumeRatio20D": 0.9254809878775727344507741465,
     "MarketStatus": "降溫",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2395",
+      "2049",
+      "4576"
+    ],
+    "WeakSymbols": [
+      "2308",
+      "4583",
+      "4585"
+    ]
+  },
+  {
+    "Theme": "AI電源／機櫃",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 6,
+    "AdvancingCount": 0,
+    "DecliningCount": 6,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -6.4145198829060194843783608183,
+    "AverageChange5D": -1.367554197143393883090514315,
+    "AverageVolumeRatio20D": 0.6966655014683819878603444274,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "6121",
+      "5309",
+      "2301"
+    ],
+    "WeakSymbols": [
+      "2308",
+      "3211",
+      "6282"
+    ]
+  },
+  {
+    "Theme": "先進封裝",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 3,
+    "AdvancingCount": 0,
+    "DecliningCount": 3,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -7.2167704738264749433628774833,
+    "AverageChange5D": -5.603747558390680828728350880,
+    "AverageVolumeRatio20D": 0.5641626871912260018559575039,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2330",
+      "3711",
+      "2449"
+    ],
+    "WeakSymbols": [
+      "2449",
+      "3711",
+      "2330"
+    ]
+  },
+  {
+    "Theme": "功率半導體",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 6,
+    "AdvancingCount": 0,
+    "DecliningCount": 6,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -7.4081745253594391883040925117,
+    "AverageChange5D": -5.1696350324478534265062022717,
+    "AverageVolumeRatio20D": 0.7433996969600570568332735097,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "8255",
+      "5425",
+      "3675"
+    ],
+    "WeakSymbols": [
+      "8261",
+      "2481",
+      "6435"
+    ]
+  },
+  {
+    "Theme": "散熱／熱管理",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 4,
+    "AdvancingCount": 0,
+    "DecliningCount": 4,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -7.521376910979026132704120375,
+    "AverageChange5D": -8.029571345723958527086266472,
+    "AverageVolumeRatio20D": 0.6378238630230389219705282037,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2421",
+      "3324",
+      "3017"
+    ],
+    "WeakSymbols": [
+      "3653",
+      "3017",
+      "3324"
+    ]
+  },
+  {
+    "Theme": "半導體材料／耗材",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 4,
+    "AdvancingCount": 0,
+    "DecliningCount": 4,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -7.652700068357328634678450670,
+    "AverageChange5D": -3.0600322404683979095504199475,
+    "AverageVolumeRatio20D": 0.6184919667018207385974126431,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
       "1560",
@@ -621,72 +529,164 @@
     ]
   },
   {
-    "Theme": "光通訊／CPO",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 7,
-    "AdvancingCount": 1,
+    "Theme": "封測",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 6,
+    "AdvancingCount": 0,
     "DecliningCount": 6,
-    "AdvanceRatioPercent": 14.285714285714285714285714286,
-    "AverageChange1D": -5.1368029546910651838018638529,
-    "AverageChange5D": 16.000054952484984804720694856,
-    "AverageVolumeRatio20D": 1.7781138328775530270826460877,
-    "MarketStatus": "降溫",
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -8.491745656202148459040187782,
+    "AverageChange5D": -5.5666434999551853211333928967,
+    "AverageVolumeRatio20D": 0.6141149588513243752761218808,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "3711",
+      "8150",
+      "6239"
+    ],
+    "WeakSymbols": [
+      "2449",
+      "3264",
+      "6257"
+    ]
+  },
+  {
+    "Theme": "PCB",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 31,
+    "AdvancingCount": 0,
+    "DecliningCount": 30,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -8.505731048016823249224666514,
+    "AverageChange5D": -3.5003362827174530445618645861,
+    "AverageVolumeRatio20D": 0.5999239502549587338317858605,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2313",
+      "6438",
+      "6153"
+    ],
+    "WeakSymbols": [
+      "8358",
+      "8046",
+      "3167"
+    ]
+  },
+  {
+    "Theme": "被動元件製造",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 8,
+    "AdvancingCount": 0,
+    "DecliningCount": 8,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -9.084402991951878387693427494,
+    "AverageChange5D": -1.7140667522778336716010356512,
+    "AverageVolumeRatio20D": 0.5661664901412137625287114112,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "2327",
+      "2375",
+      "2472"
+    ],
+    "WeakSymbols": [
+      "6449",
+      "3026",
+      "2492"
+    ]
+  },
+  {
+    "Theme": "半導體設備",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 7,
+    "AdvancingCount": 0,
+    "DecliningCount": 7,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -9.548868100119829425147066540,
+    "AverageChange5D": -4.941188237072664348771073850,
+    "AverageVolumeRatio20D": 0.5720492609695992061667603790,
+    "MarketStatus": "轉弱",
+    "Source": "user_api_market_data",
+    "LeadingSymbols": [
+      "5443",
+      "6187",
+      "3131"
+    ],
+    "WeakSymbols": [
+      "6640",
+      "3583",
+      "2467"
+    ]
+  },
+  {
+    "Theme": "光通訊／CPO",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 7,
+    "AdvancingCount": 0,
+    "DecliningCount": 7,
+    "AdvanceRatioPercent": 0.0,
+    "AverageChange1D": -9.549456925125644678808828143,
+    "AverageChange5D": -4.0906852942528678202773095257,
+    "AverageVolumeRatio20D": 0.5984239945163402831446151254,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
       "4979",
-      "3450",
-      "4977"
+      "6442",
+      "3081"
     ],
     "WeakSymbols": [
-      "3081",
-      "6442",
+      "3163",
+      "3450",
       "3363"
     ]
   },
   {
-    "Theme": "載板",
-    "AsOfDate": "2026-12-04T00:00:00",
-    "StockCount": 4,
+    "Theme": "高速材料／CCL",
+    "AsOfDate": "2026-12-07T00:00:00",
+    "StockCount": 3,
     "AdvancingCount": 0,
-    "DecliningCount": 4,
+    "DecliningCount": 3,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -5.147576755443271483134024460,
-    "AverageChange5D": 13.441771327097848272495144605,
-    "AverageVolumeRatio20D": 0.9571314376638878923606355289,
+    "AverageChange1D": -9.918749944902432027859395950,
+    "AverageChange5D": 4.294682075543556454547762720,
+    "AverageVolumeRatio20D": 1.0486850707106860126590159232,
     "MarketStatus": "降溫",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "4958",
-      "3037",
-      "8046"
+      "6213",
+      "6274",
+      "2383"
     ],
     "WeakSymbols": [
-      "3189",
-      "8046",
-      "3037"
+      "2383",
+      "6274",
+      "6213"
     ]
   },
   {
-    "Theme": "散熱／熱管理",
-    "AsOfDate": "2026-12-04T00:00:00",
+    "Theme": "載板",
+    "AsOfDate": "2026-12-07T00:00:00",
     "StockCount": 4,
     "AdvancingCount": 0,
     "DecliningCount": 4,
     "AdvanceRatioPercent": 0.0,
-    "AverageChange1D": -5.6741583018517040748252463075,
-    "AverageChange5D": 5.9831877226705313499513156575,
-    "AverageVolumeRatio20D": 0.5811479207886410244898986348,
-    "MarketStatus": "降溫",
+    "AverageChange1D": -9.935064907661102757118413895,
+    "AverageChange5D": -5.941386204931512595197402560,
+    "AverageVolumeRatio20D": 0.4187021731247511785342740295,
+    "MarketStatus": "轉弱",
     "Source": "user_api_market_data",
     "LeadingSymbols": [
-      "2421",
-      "3653",
-      "3017"
+      "3189",
+      "3037",
+      "4958"
     ],
     "WeakSymbols": [
-      "3324",
-      "3017",
-      "3653"
+      "8046",
+      "4958",
+      "3037"
     ]
   }
 ]
