@@ -18008,6 +18008,15 @@
     "Source": "TWSE/TPEX official company basics; theme_needs_review"
   },
   {
+    "Symbol": "7548",
+    "Name": "偉喬生醫",
+    "Industry": "待分類",
+    "Themes": [],
+    "CoreThemes": [],
+    "Enabled": true,
+    "Source": "needs_review"
+  },
+  {
     "Symbol": "7551",
     "Name": "知識科技",
     "Industry": "待分類",
@@ -20242,6 +20251,15 @@
   {
     "Symbol": "7975",
     "Name": "佳宸",
+    "Industry": "待分類",
+    "Themes": [],
+    "CoreThemes": [],
+    "Enabled": true,
+    "Source": "needs_review"
+  },
+  {
+    "Symbol": "7977",
+    "Name": "亞洲準譯",
     "Industry": "待分類",
     "Themes": [],
     "CoreThemes": [],
